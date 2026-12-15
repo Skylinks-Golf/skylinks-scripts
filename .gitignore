@@ -2,3 +2,9 @@ node_modules
 member_data_export/node_modules
 .env
 members.db
+
+# Member data never goes in this repo
+legacy/memberships/airtable_photo_fetch/exported_photos/
+legacy/membership-cards-db-sync/artifacts/airtable_schema.csv
+*.db
+*.sqlite
